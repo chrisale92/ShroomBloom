@@ -1100,7 +1100,7 @@
     (async function initializeGrowOfferTimer() {
 
       const ACTIVE_MS = 48 * 60 * 60 * 1000;
-      const CLOSED_MS = 24 * 60 * 60 * 1000;
+      const CLOSED_MS = 0;
       const CYCLE_MS = ACTIVE_MS + CLOSED_MS;
 
       // Optional fixed launch date.
@@ -1108,7 +1108,7 @@
       // set this once after the initial publication.
       //
       // Example: '2026-11-08T07:00:00Z'
-      const FIXED_LAUNCH_UTC = '';
+      const FIXED_LAUNCH_UTC = '2026-12-11T01:00:00Z';
 
       // Fallback if GitHub's commit timestamp is unavailable.
       const FALLBACK_LAUNCH_UTC = '2026-11-08T07:00:00Z';
